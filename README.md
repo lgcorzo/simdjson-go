@@ -14,7 +14,7 @@ Maintained fork of [minio/simdjson-go](https://github.com/minio/simdjson-go). It
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Golang port of simdjson parsing gigabytes of JSON per second via SIMD, enabling real-time Kafka event ingestion without exceeding sandbox RAM bounds.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Golang port of simdjson parsing gigabytes of JSON per second via SIMD, enabling real-time Kafka event ingestion without exceeding sandbox RAM bounds.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
